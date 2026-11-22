@@ -31,10 +31,6 @@ subgroups:
         price: "15"
         description: Thai Basil Infused Sarti Rosa, Fresh Grapefruit Juice, Fresh Lime
           Juice, Prosecco
-      - title: Patron Saint of Southie
-        price: "15"
-        description: Clontarf Whiskey, Peach Liqueur, Fresh Lime Juice, White Cranberry
-          Juice
       - description: "Mediterranean Red Wine Blend, Housemade Ginger Liqueur, Brandy,
           Hibiscus, Fresh Citrus Juices "
         price: "15"
