@@ -16,6 +16,10 @@ subgroups:
 
         price: "7"
         title: Rotating Jello Shots
+      - price: "15"
+        title: "\"Yo, Adrian!\" Rockey's Mai Tai"
+        description: Mad River Maple Cask Rum, Rockey's Botanical Liqueur, Fresh Lime
+          Juice, Orgeat (nut free)
       - title: I Dough What I Want
         price: "15"
         description: Ole Smoky Cookie Dough Whiskey, House Strawberry Puree, Vanilla Vodka
@@ -51,7 +55,7 @@ subgroups:
           Just ask for Baileys Irish Cream!) "
         price: "16"
         title: "'Shine Espresso Martini"
-      - title: Patio Crusher
+      - title: Endless Summer
         description: Aperol, Fresh Lemon Juice, Cinnamon, Pineapple Juice, Bubbles
         price: "15"
       - title: Moonshine's Rye Manhattan
