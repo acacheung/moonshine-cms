@@ -70,9 +70,10 @@ subgroups:
       - title: Chef's Whim Soup of the Day
         price: 14 regular / 24 grande
         description: >+
-          Thai Coconut Hot N’ Sour Soup (Pescatarian…contains Dairy, Coconut)
+          Mama Mei’s Lionshead Pork Meatball Soup:
 
-          Thailand’s Famous Tom Kha Gai with Coconut Lemongrass Broth, Mushrooms and Savory Ginger Nuoc Cham
+          Clear Glass Sweet Potato Noodles, Simmered Napa Cabbage-Shitake Broth, Savory Chinese Pork Meatballs
+
 
       - description: Heirloom quinoa, Sautéed kale, Creamy Caesar dressing, Wonton
           crisps, Shaved pecorino cheese
