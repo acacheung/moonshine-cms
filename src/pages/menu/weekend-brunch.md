@@ -184,11 +184,10 @@ subgroups:
     title: The Main Affair
   - description: Our all-time favorite dishes, available whenever the kitchen is open!
     items:
-      - description: >+
-          Thai Coconut Hot N’Sour Soup
-           (Pescatarian…contains Dairy, Coconut)
-          Thailand’s Famous Tom Kha Gai with Coconut Lemongrass Broth, Mushrooms and Savory Ginger Nuoc Cham
+      - description: >
+          Mama Mei’s Lionshead Pork Meatball Soup
 
+          Clear Glass Sweet Potato Noodles, Simmered Napa Cabbage-Shitake Broth, Savory Chinese Pork Meatballs
         price: 14 / 24
         title: Chef’s Whim Soup for the Soul
       - description: >
