@@ -219,19 +219,16 @@ subgroups:
         price: "24"
         title: Grass-fed Beef Burger**  Boston's Best Award Winner
       - description: >-
-          “The Thanksgiving Poutine” Burger topped with Sweet Potato French
-          Fries, Stuffing, Melted Mozzarella Cheese Curds, Turkey Sausage, House
-          Gravy, Maple Cranberries & Crispy Sage  
+          “Not Yo Mama’s Mac n’ Cheese” Burger: Triple Cheese Spiral Mac n’
+          Cheese, Creamy Cheddar Béchamel, Cavatappi Pasta 
 
-          … add cheddar cheese $2 ..add jalapeno bacon $4
-
-          …add fried egg $3 …add jalapenos $2…add avocado $3 
+          & Crushed Cheez-Its served with Kraft Cheesy Seasoned Shoestring Fries 
 
           … add cheddar cheese $2 ..add jalapeno bacon $4
 
           …add fried egg $3 …add jalapeños $2…add avocado $3 
         price: "29"
-        title: November 2026's  VIP burger of the Month
+        title: December 2026's  VIP burger of the Month
     title: All-Day / All-Night Allstars
   - description: " All the sides & Fixin’s"
     items:
