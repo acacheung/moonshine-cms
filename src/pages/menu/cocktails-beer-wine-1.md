@@ -79,9 +79,6 @@ subgroups:
       - title: (draft) Garage Beer Classic Light Lager
         price: "7"
         description: 16 oz draft
-      - title: Dorchester Brewing Festbier Lager
-        price: "10"
-        description: 16 oz tallboy can
       - title: Two Roads Brewing Company "Lushee" Passion Fruit Tart Ale
         price: "8"
         description: 16 oz tallboy can
