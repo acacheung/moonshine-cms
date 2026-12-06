@@ -17,10 +17,14 @@ subgroups:
           Vanilla Shortbread, Sliced Banana, Sea Salted Caramel 
         price: "14"
         title: "Menu Addition: Bananas n’ Cream Gooey Butter Cake"
-      - description: >2
-                              
-           Pumpkin Pie Custard, Local Honey, Toasted Pistachios, Crinkled Cinnamon-Sugar Baked Phyllo Dough 
-        title: "Menu Addition: Pumpkin-Pistachio Baklava Crinkle "
+      - description: |+2
+                                   
+          House Dulce de Leche Caramel Sauce,
+           Chantilly Whipped Cream  
+          …make it à la mode…add a scoop of french vanilla
+           or toasted pistachio ice cream $3 
+
+        title: "Menu Addition: Warm Sticky Toffee Bread Pudding"
         price: "15"
       - description: "Toasted Pistachio Ice Cream, Homemade Brown Butter Shredded
           Filo-Kataifi, Hazelnut Chocolate Sauce, Whipped Cream "
