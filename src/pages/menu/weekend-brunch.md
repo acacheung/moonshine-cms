@@ -283,7 +283,7 @@ subgroups:
   - description: " (Dessert)"
     items:
       - description: |+2
-                                    
+                                  
           House Dulce de Leche Caramel Sauce,
            Chantilly Whipped Cream  
           …make it à la mode…add a scoop of french vanilla
