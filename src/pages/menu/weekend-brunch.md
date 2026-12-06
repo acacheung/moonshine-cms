@@ -282,12 +282,15 @@ subgroups:
     title: All the sides & Fixin’s
   - description: " (Dessert)"
     items:
-      - description: |2
-           Pie Custard, Local Honey,
-           Toasted Pistachios, Crinkled Cinnamon-
-          Sugar Baked Phyllo Dough 
+      - description: |+2
+                                    
+          House Dulce de Leche Caramel Sauce,
+           Chantilly Whipped Cream  
+          …make it à la mode…add a scoop of french vanilla
+           or toasted pistachio ice cream $3 
+
         price: "15"
-        title: "Menu Addition: Pumpkin-Pistachio Baklava Crinkle"
+        title: "Menu Addition: Warm Sticky Toffee Bread Pudding "
       - description: >-2
                                     
           Large Croissant-Wrapped Apple Pie Filled Dumpling, Sea Salted Caramel, Baked Almond Frangipane, French Vanilla Ice Cream 
