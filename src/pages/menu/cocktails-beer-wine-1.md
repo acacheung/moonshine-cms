@@ -215,13 +215,12 @@ subgroups:
     title: "Non-Alcoholic "
   - description: ""
     items:
-      - description: Reyka...$10...Tito's Handmade...$11...Ketel One...$12...Grey
+      - description: "Reyka...$10...Tito's Handmade...$11...Ketel One...$12...Grey
           Goose...$12...Grand Ten Firepuncher...$11...Grand Ten Firepuncher
           Black $10...Żubrówka Bison Grass ...$11...Faber Cold Brew Coffe
           Vodka..$11... New Amsterdam Raspberry..$10...Grainger's
           Orange...$10...New Amsterdam Citron...$10...888 Blueberry...$11...888
-          Cranberry...$11...888 Vanilla $11 ... Black Infusions Apricot Infused
-          Vodka...$10...
+          Cranberry...$11...888 Vanilla $11 ... "
         price: xxxxx
         title: "Vodka "
       - description: Gin Lane London Dry...$10...Bombay Sapphire...$11...
@@ -235,8 +234,7 @@ subgroups:
           Teramana Anejo...$13.....Espolon Blanco...$11... Espolon
           Reposado...$12.. .House Infused Spicy Tequila...$12...Don Julio
           Blanco...$12...Don Julio Reposado..$13...  Libélula Tequila...$12 ...
-          Xicaru Silver Mezcal...$11...Del Maguey Vida Mezcal ..$12...Banhez
-          Mezcal Artesanal $12
+          Xicaru Silver Mezcal...$11...
         price: xxxxx
         title: "Tequila & Mezcal "
       - description: Mad River Distilling Rum 44...$10...Sailor Jerry...$10...Goslings
