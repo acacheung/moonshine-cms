@@ -175,9 +175,6 @@ subgroups:
       - description: North Coast, CA (Napa, Sonoma & Mendocino counties)
         price: 14 / 48
         title: (red) 2020 Contour Cabernet Sauvignon
-      - title: "(red) 2023 Bava \"Libera\" Barbera d' Asti "
-        price: 15 / 50
-        description: Piedmont, Italy
     title: Wine List
   - items:
       - description: "Pineapple Juice, Fresh Lime, Fever Tree Ginger Beer "
