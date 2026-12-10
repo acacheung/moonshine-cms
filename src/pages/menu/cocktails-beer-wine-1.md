@@ -73,7 +73,7 @@ subgroups:
       - description: 16 oz draft
         price: "8"
         title: (draft) Dorchester Brewing Co. "Galaxy Lights" Session IPA
-      - title: (draft) Jack's Abby "Extra Layer" Winter Fest Lager
+      - title: (draft) Allagash Ski House Winter White Ale
         price: "8"
         description: 16 oz draft
       - title: (draft) Garage Beer Classic Light Lager
