@@ -85,6 +85,9 @@ subgroups:
       - title: Night Shift's "Teddie Beer" Peanut Butter Porter
         price: "10"
         description: 16 oz tallboy can
+      - title: Burlington Beer Co.'s Krampus Wizard Double IPA
+        price: "10"
+        description: 16 oz tallboy can
       - title: SunCruiser Iced Tea & Lemonade
         price: "10"
         description: "12 oz can "
