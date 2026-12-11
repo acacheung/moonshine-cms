@@ -35,10 +35,6 @@ subgroups:
         price: "15"
         description: Thai Basil Infused Sarti Rosa, Fresh Grapefruit Juice, Fresh Lime
           Juice, Prosecco
-      - description: "Mediterranean Red Wine Blend, Housemade Ginger Liqueur, Brandy,
-          Hibiscus, Fresh Citrus Juices "
-        price: "15"
-        title: Sahil's Ginger Hibiscus Red Sangria
       - description: "House Infused Spicy Organic Tequilla, Ginger Liqueur, Fresh Lime,
           Agave "
         price: "15"
