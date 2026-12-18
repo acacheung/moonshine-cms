@@ -15,20 +15,11 @@ subgroups:
           Calabrian Chili Spiced 
 
           Marinara Dipping Sauce
-      - title: "Menu Addition: Autumn Roasted “Bacon & Blue” Beet Salad"
-        price: 18 regular / 28 grande
-        description: Crumbled Roquefort Blue Cheese, Mandarin Oranges, Mixed Greens,
-          Sesame Candied Walnuts, Bacon Balsamic Vinaigrette
       - description: >
           
           Mini Belgian Waffle Bites with Baked Brie, Homemade Raspberry Jam, Sesame Candied Walnuts & Maple Syrup 
         price: 18 regular (4)  / 28 grande  (8)
         title: "Menu Addition:  Baked Brie & Waffle Bites "
-      - description: "Herbed Garlic Crostini, Heirloom Cherry
-          Tomatoes,                                           Crispy Basil,
-          Balsamic Glaze "
-        title: "Menu Addition:  'Shine Whipped Ricotta Bruschetta"
-        price: 17 regular (4) / 28 grande (8)
       - title: "Menu Addition: Pork Belly Bao Buns"
         price: 18 (2) / 27 (3)
         description: Braised Thai BBQ Pork Belly, Soft Steamed Chinatown Buns, Honey
@@ -41,8 +32,13 @@ subgroups:
           kale
         price: 14 regular / 22 grande
         title: Local Mixed Greens Salad
+      - description: "Herbed Garlic Crostini, Heirloom Cherry
+          Tomatoes,                                           Crispy Basil,
+          Balsamic Glaze "
+        title: "'Shine Whipped Ricotta Bruschetta"
+        price: 17 regular (4) / 28 grande (8)
       - description: >2
-           Warm Crispy Artichoke Hearts, Grilled Radicchio, Chickpeas, Avocado, Quinoa, Feta Cheese, Creamy Pesto Dressing, Aged Balsamic
+           Warm Crispy Artichoke Hearts, Roasted Beets, Chickpeas, Avocado, Quinoa, Feta Cheese, Creamy Pesto Dressing, Aged Balsamic
         price: 19 regular / 29 grande
         title: " Warm Crispy Artichoke Salad"
       - description: Sweet and spicy honey-sambal, real jalapeno crab filling
@@ -166,12 +162,12 @@ subgroups:
   - description: Don't forget to top it off by adding your favorite proteins,
       fixins, sides & sauces to any dish.
     items:
-      - title: "Menu Addition: Hot Mess Italian Beef Dip Sandwich "
+      - description: |
+          Baked Parisienne Gnocchi, Slow-Cooked 
+          Creamy Chicken Stew, English Peas, 
+          Mirepoix, Pot Pie Gravy
         price: "29"
-        description: >
-          Slow-Cooked Italian Beef Sandwich on French Bread, House Pepperoncini
-          Giardiniera, Melted Provolone Cheese served with a Side of Beef
-          Dipping Jus and House Shoestring Fries 
+        title: "Menu Addition: ‘Shine Winter Classic  “Chicken n’ Dumplings”"
       - description: |2
                                      
           Red Wine Braised Rabbit, Brown Butter 
@@ -188,6 +184,12 @@ subgroups:
         price: "29"
         description: House Kimchi, Stirfried Tofu, Warm Sushi Rice, Baby Bok Choy, Fried
           Egg, Sticky Soy, Sesame-Gochujang Glaze **Available Vegetarian
+      - title: "Menu Addition: Hot Mess Italian Beef Dip Sandwich "
+        price: "29"
+        description: >
+          Slow-Cooked Italian Beef Sandwich on French Bread, House Pepperoncini
+          Giardiniera, Melted Provolone Cheese served with a Side of Beef
+          Dipping Jus and House Shoestring Fries 
       - description: Sharp cheddar, Housemade aioli, LTO, House-cut shoestring french
           fries...... Now available Vegan, just ask! Also ask About our House
           Vegan Aioli!
