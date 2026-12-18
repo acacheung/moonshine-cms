@@ -66,18 +66,12 @@ subgroups:
     title: "Cheers To The Weekend! "
   - description: ' All portions available "Regular" or "Go Grande"'
     items:
-      - description: "Warm Crispy Artichoke Hearts, Grilled
-          Radicchio,                              Chickpeas, Avocado, Heirloom
-          Quinoa, Feta Cheese,                            Creamy Pesto Dressing,
-          Aged Balsamic       "
+      - description: "Warm Crispy Artichoke Hearts, Roasted
+          Beets,                           Chickpeas, Avocado, Heirloom Quinoa,
+          Feta Cheese,                            Creamy Pesto Dressing, Aged
+          Balsamic       "
         price: 19 regular / 29 grande
         title: "Menu Addition: crispy artichoke salad "
-      - description: >2
-                                
-                   Crumbled Roquefort Blue Cheese, Mandarin Oranges, Mixed Greens, Sesame Candied Walnuts, 
-          Bacon Balsamic Vinaigrette *Available Vegetarian 
-        price: "18 regular / 28 grande "
-        title: "Menu Addition: Autumn Roasted  “Bacon & Blue” Beet Salad "
       - description: " Herbed Garlic Crostini, Heirloom Cherry
           Tomatoes,                                           Crispy Basil,
           Strawberry-Balsamic Glaze "
