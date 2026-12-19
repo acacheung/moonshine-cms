@@ -57,6 +57,10 @@ subgroups:
       - title: Moonshine's Rye Manhattan
         price: "16"
         description: Michter's Straight Rye, Antica Sweet Vermouth, Angostura Bitters
+      - title: Sahil's Ginger Hibiscus Red Sangria
+        price: "15"
+        description: Red Wine, Housemade Ginger Liqueur, Red Hibiscus Flowers, Fresh
+          Citrus Juices, Fresh Fruit
     title: "’Shine Specialty Cocktails "
   - description: "please note this menu is subject to change "
     items:
