@@ -16,6 +16,9 @@ subgroups:
 
         price: "7"
         title: Rotating Jello Shots
+      - title: "Holiday Cocktail Addition: 'Shine Cookies 'N Cream Boozy Eggnog"
+        price: "14"
+        description: Ole Smoky Eggnog Moonshine, Golden Eggnog, Mini Cookies
       - price: "15"
         title: "\"Yo, Adrian!\" Rockey's Mai Tai"
         description: Mad River Maple Cask Rum, Rockey's Botanical Liqueur, Fresh Lime
